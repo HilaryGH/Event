@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Future of Product Summit 2026",
+    "description": "A full-day conference for product leaders and builders covering strategy, experimentation, and AI-powered roadmapping.",
+    "date": "2026-04-24T09:00:00.000Z",
+    "location": "San Francisco, CA",
+    "price": 249,
+    "image": "https://images.pexels.com/photos/1181395/pexels-photo-1181395.jpeg"
+  },
+  {
+    "title": "Midnight Lights Music Festival",
+    "description": "Three nights of live music across two stages featuring indie, electronic, and pop artists from around the world.",
+    "date": "2026-05-03T18:00:00.000Z",
+    "location": "Austin, TX",
+    "price": 189,
+    "image": "https://images.pexels.com/photos/167636/pexels-photo-167636.jpeg"
+  },
+  {
+    "title": "Design Systems Live Workshop",
+    "description": "Hands-on workshop where design and engineering teams learn to build and scale robust design systems.",
+    "date": "2026-06-12T16:00:00.000Z",
+    "location": "Remote · Live Stream",
+    "price": 79,
+    "image": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg"
+  }
+]
+
